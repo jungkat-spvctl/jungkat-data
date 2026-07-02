@@ -1,0 +1,38 @@
+# Tablets
+
+This section contains tablets product references from Jungkat.
+
+## Products
+
+- [Apple iPad Air M4](apple-ipad-air-m4.md)
+- [Huawei Matepad Mini](huawei-matepad-mini.md)
+- [iPad 11\-inch 2025](ipad-11-inch-2025.md)
+- [iPad Air 11\-inch M3](ipad-air-11-inch-m3.md)
+- [iPad Air 13\-inch M3](ipad-air-13-inch-m3.md)
+- [iPad mini A17 Pro](ipad-mini-a17-pro.md)
+- [iPad Pro 11\-inch M4](ipad-pro-11-inch-m4.md)
+- [iPad Pro 13\-inch M4](ipad-pro-13-inch-m4.md)
+- [Oppo Pad 3](oppo-pad-3.md)
+- [Oppo Pad Neo](oppo-pad-neo.md)
+- [Oppo Pad SE](oppo-pad-se.md)
+- [Poco Pad M1](poco-pad-m1.md)
+- [Poco Pad X1](poco-pad-x1.md)
+- [Redmi Pad](redmi-pad.md)
+- [Redmi Pad 2](redmi-pad-2.md)
+- [Redmi Pad 2 Pro](redmi-pad-2-pro.md)
+- [Redmi Pad Pro](redmi-pad-pro.md)
+- [Redmi Pad SE 8\.7](redmi-pad-se-8-7.md)
+- [Samsung Galaxy Tab A11](samsung-galaxy-tab-a11.md)
+- [Samsung Galaxy Tab S10 FE 5G](samsung-galaxy-tab-s10-fe-5g.md)
+- [Samsung Galaxy Tab S10 FE WIFI](samsung-galaxy-tab-s10-fe-wifi.md)
+- [Samsung Galaxy Tab S10 FE\+ 5G](samsung-galaxy-tab-s10-fe-5g-2.md)
+- [Samsung Galaxy Tab S10 FE\+ WIFI](samsung-galaxy-tab-s10-fe-wifi-2.md)
+- [Samsung Galaxy Tab S10\+ 5G](samsung-galaxy-tab-s10-5g.md)
+- [Samsung Galaxy Tab S11](samsung-galaxy-tab-s11.md)
+- [Samsung Galaxy Tab S11 5G](samsung-galaxy-tab-s11-5g.md)
+- [Samsung Galaxy Tab S11 Ultra 5G](samsung-galaxy-tab-s11-ultra-5g.md)
+- [Xiaomi Pad 7](xiaomi-pad-7.md)
+- [Xiaomi Pad 7 Pro](xiaomi-pad-7-pro.md)
+- [Xiaomi Pad 8](xiaomi-pad-8.md)
+- [Xiaomi Pad 8 Pro](xiaomi-pad-8-pro.md)
+- [Xiaomi Redmi Pad 2 9\.7](xiaomi-redmi-pad-2-9-7.md)
