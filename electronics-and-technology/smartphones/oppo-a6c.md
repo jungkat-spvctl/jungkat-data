@@ -1,6 +1,6 @@
 [Jungkat Data](../../README.md) / [Electronics & Technology](../README.md) / [Smartphones](README.md)
 
-# Oppo A6c
+# OPPO A6c
 
 Baik Anda seorang kreator konten maupun pengguna dengan rutinitas padat, OPPO memiliki solusi smartphone yang tepat. OPPO A6c didesain khusus sebagai pekerja keras yang mengawinkan kelancaran layar 120Hz, bodi berdaya tahan tinggi, dan kenyamanan navigasi untuk urusan bekerja hingga belajar online. Keandalan perangkat ini disempurnakan oleh tajuk utamanya: Baterai Besar 7000mAh, Aktivitas Tahan Lama. Di segmen berbeda, OPPO Find X9s menargetkan audiens premium yang haus akan kualitas visual. Berbekal teknologi kamera Hasselblad, panel AMOLED, baterai lega, dan performa chipset teranyar dalam balutan desain tipis, flagship ini memastikan pengalaman kreasi serta hiburan berjalan sangat menyenangkan.
 
@@ -19,4 +19,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-06-11 10:12:37 UTC.*
+*Updated on 2026-07-11 01:35:34 UTC.*

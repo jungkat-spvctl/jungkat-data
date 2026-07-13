@@ -1,6 +1,6 @@
 [Jungkat Data](../../README.md) / [Electronics & Technology](../README.md) / [Smartphones](README.md)
 
-# Oppo Find X9 Ultra
+# OPPO Find X9 Ultra
 
 OPPO Find X9 Ultra menawarkan sistem pencitraan Hasselblad yang lengkap, mulai dari kamera utama 200MP, telefoto 200MP, hingga ultra‑telefoto 50MP dengan stabilisasi OIS,untuk menangkap detail halus dan warna alami. Hasilnya, kebutuhan memotret di kondisi beragam dapat diandalkan tanpa banyak kompromi; ciri khas produk ini adalah “Kamera Hasselblad, detail tiap momen”.
 
@@ -19,4 +19,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-06-27 00:10:56 UTC.*
+*Updated on 2026-07-11 01:34:44 UTC.*
