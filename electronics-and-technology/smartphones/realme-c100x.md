@@ -19,4 +19,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-06-11 10:14:10 UTC.*
+*Updated on 2026-07-22 09:51:47 UTC.*

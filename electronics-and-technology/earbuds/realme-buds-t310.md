@@ -19,4 +19,4 @@ Category:
 
 [Earphones](https://jungkat.com/category/earphones)
 
-*Updated on 2026-06-01 14:50:55 UTC.*
+*Updated on 2026-07-21 02:44:35 UTC.*

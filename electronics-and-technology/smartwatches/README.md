@@ -16,6 +16,8 @@ This section contains smartwatches product references from Jungkat.
 - [Redmi Watch 5](redmi-watch-5.md)
 - [Redmi Watch 5 Active](redmi-watch-5-active.md)
 - [Redmi Watch 5 Lite](redmi-watch-5-lite.md)
+- [Samsung Galaxy Watch Ultra2](samsung-galaxy-watch-ultra2.md)
+- [Samsung Galaxy Watch9](samsung-galaxy-watch9.md)
 - [Vivo Watch 3](vivo-watch-3.md)
 - [Vivo Watch GT](vivo-watch-gt.md)
 - [Vivo Watch GT2](vivo-watch-gt2.md)
