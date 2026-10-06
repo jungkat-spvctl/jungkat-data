@@ -6,9 +6,6 @@ OPPO Find X9s menonjol lewat ciri khas produk: Potret Jernih dengan Triple Kamer
 
 Daya dan kelengkapan fitur sehari‑hari juga disusun matang: layar AMOLED 120Hz 6,59 inci, baterai 7025 mAh dengan pengisian SUPERVOOC 80W, serta chipset MediaTek Dimensity 9500s (3 nm) yang dioptimalkan oleh Trinity Engine. Artikel ini mengupas implikasi spesifikasi tersebut agar Anda bisa menentukan varian yang paling pas sebelum membeli OPPO Find X9s.
 
-Website:
-https://www.oppo.com/id/smartphones/series-find-x/find-x9s/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 09:50:08 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

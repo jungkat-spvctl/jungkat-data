@@ -6,9 +6,6 @@ Huawei Mate 80 Pro membawa ciri khas produk yang mudah dipahami: foto dibuat den
 
 Di luar kamera, smartphone ini juga menawarkan layar OLED 6,75 inci dengan kecerahan puncak 3000 nits, baterai 5750 mAh, pengisian daya 100W, RAM 16 GB, penyimpanan 512 GB, serta bodi dengan Kunlun Glass generasi ke-2 dan sertifikasi IP68 + IP69. Artikel ini membahas Huawei Mate 80 Pro dari sisi manfaat, spesifikasi, ketahanan, konektivitas, hingga tipe pengguna yang paling relevan.
 
-Website:
-https://consumer.huawei.com/id/phones/mate80-pro/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 09:56:23 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

@@ -6,9 +6,6 @@ Vivo Y03 hadir sebagai smartphone yang dirancang untuk kebutuhan penggunaan hari
 
 Vivo Y03 tersedia dalam beberapa varian memori yang dijual resmi di Indonesia. Perangkat ini hadir dalam konfigurasi 4GB RAM dengan pilihan penyimpanan 64GB dan 128GB ROM. Selain itu, perangkat ini juga dilengkapi dengan fitur Extended RAM hingga 4GB untuk membantu meningkatkan performa.
 
-Website:
-https://www.vivo.com/id/products/y03
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 01:03:54 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

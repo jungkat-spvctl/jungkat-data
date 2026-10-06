@@ -9,4 +9,5 @@ Browse electronics & technology product references published by Jungkat.
 - [Smartphones](smartphones/README.md)
 - [Smartwatches](smartwatches/README.md)
 - [Tablets](tablets/README.md)
+- [Technologies](technologies/README.md)
 - [Uncategorized](uncategorized/README.md)

@@ -6,9 +6,6 @@ Vivo V50 Lite hadir di Indonesia sebagai smartphone yang dirancang untuk memberi
 
 Di pasar Indonesia, Vivo V50 Lite tersedia dalam dua konfigurasi memori. Varian yang dipasarkan adalah 8GB RAM dengan penyimpanan 128GB serta 8GB RAM dengan penyimpanan 256GB. Kapasitas ini memberi ruang yang cukup untuk menyimpan foto, video, dan aplikasi tanpa cepat kehabisan ruang. RAM 8GB juga membantu perangkat menjalankan beberapa aplikasi secara bersamaan dengan lebih lancar.
 
-Website:
-https://www.vivo.com/id/products/v50-lite
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-09 06:54:51 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

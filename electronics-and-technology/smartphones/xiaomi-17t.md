@@ -6,9 +6,6 @@ Di era di mana smartphone telah bertransformasi menjadi pusat dari segala aktivi
 
 Banyak pengguna menginginkan perangkat yang mampu memotret objek jauh tanpa kehilangan detail, tetap nyaman digunakan di bawah sinar matahari, dan tidak membuat khawatir soal daya baterai. Xiaomi 17T menjawab kebutuhan tersebut melalui kombinasi kamera telefoto Leica, layar AMOLED dengan tingkat kecerahan tinggi, dan baterai berkapasitas besar.
 
-Website:
-https://www.mi.co.id/id/product/xiaomi-17t/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 09:44:51 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

@@ -6,9 +6,6 @@ Vivo X200 Pro hadir sebagai smartphone kelas flagship yang dirancang untuk membe
 
 Perangkat ini membawa konsep "Smartphone Flagship dengan Kamera ZEISS Profesional dan Performa Tinggi untuk Fotografi dan Gaming". Kombinasi teknologi kamera dan performa membuat perangkat ini mampu memenuhi kebutuhan pengguna yang aktif membuat konten maupun bermain game.
 
-Website:
-https://www.vivo.com/id/products/x200-pro
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 00:37:02 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

@@ -6,9 +6,6 @@ Samsung Galaxy Z Fold8 Ultra menggabungkan layar lipat 8 inci, bodi setipis 4,1 
 
 Ciri khas produk Tipis, Tangguh dan Pintar tercermin pada rancangan fisik, kemampuan multitasking, baterai 5.000 mAh, dan Galaxy AI. Hasilnya adalah ponsel yang dapat berubah dari perangkat komunikasi berukuran ringkas menjadi ruang kerja luas saat dibuka.
 
-Website:
-https://www.samsung.com/id/smartphones/galaxy-z-fold8-ultra/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-08-02 02:27:53 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

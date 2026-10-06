@@ -6,9 +6,6 @@ Vivo V60 Lite 5G hadir di Indonesia sebagai smartphone yang menggabungkan desain
 
 Vivo memasarkan Vivo V60 Lite 5G di Indonesia dalam beberapa konfigurasi memori. Perangkat ini tersedia dalam 8GB RAM dengan penyimpanan 256GB serta 12GB RAM dengan penyimpanan 512GB. Kapasitas penyimpanan yang besar membantu pengguna menyimpan foto, video, dan aplikasi tanpa khawatir cepat penuh. RAM yang besar juga membantu menjalankan beberapa aplikasi secara bersamaan dengan lebih lancar.
 
-Website:
-https://www.vivo.com/id/products/v60-lite-5g
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 00:42:35 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

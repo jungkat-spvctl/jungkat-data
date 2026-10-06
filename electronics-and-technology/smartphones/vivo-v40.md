@@ -6,9 +6,6 @@ Vivo V40 hadir di Indonesia sebagai smartphone yang dirancang untuk menghadirkan
 
 Di pasar Indonesia, Vivo V40 tersedia dalam beberapa konfigurasi memori resmi. Varian yang dipasarkan meliputi 8GB RAM dengan penyimpanan 256GB serta 12GB RAM dengan penyimpanan 256GB. Kapasitas penyimpanan yang luas membantu pengguna menyimpan foto, video, dan berbagai aplikasi tanpa khawatir cepat penuh. RAM yang besar juga membantu perangkat menjalankan banyak aplikasi secara bersamaan dengan lebih lancar.
 
-Website:
-https://www.vivo.com/id/products/param/v40
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-09 09:54:50 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

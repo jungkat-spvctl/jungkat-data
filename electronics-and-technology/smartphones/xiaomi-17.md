@@ -6,9 +6,6 @@ Xiaomi 17 hadir sebagai smartphone premium yang menggabungkan desain compact, ka
 
 Desain compact menjadi salah satu daya tarik utama Xiaomi 17. Bodinya terasa nyaman digenggam dalam berbagai aktivitas harian seperti mengetik, mengambil foto, hingga menikmati hiburan. Dimensi 151.1 x 71.8 x 8.1 mm membuat smartphone ini tetap praktis digunakan tanpa terasa besar di tangan. Bobot 191 gram juga membantu penggunaan terasa lebih seimbang dan nyaman.
 
-Website:
-https://www.mi.co.id/id/product/xiaomi-17/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:16:42 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

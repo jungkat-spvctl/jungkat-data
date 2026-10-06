@@ -6,9 +6,6 @@ OPPO A79 5G hadir sebagai "Smartphone 5G Stylish dengan Audio Stereo dan Perform
 
 Dari sisi desain, OPPO A79 5G resmi Indonesia hadir dalam dua pilihan warna, yaitu Hitam Misteri dan Ungu Bercahaya. Bodi perangkat memiliki ketebalan yang sedikit berbeda tergantung warna, yakni sekitar 7.99 mm untuk Hitam Misteri dan sekitar 8.04 mm untuk Ungu Bercahaya. Bobotnya tercantum sekitar 193 g. Ukuran ini membantu perangkat tetap nyaman digenggam untuk penggunaan sehari-hari.
 
-Website:
-https://www.oppo.com/id/smartphones/series-a/a79-5g/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-02-27 08:26:13 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

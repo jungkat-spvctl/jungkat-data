@@ -6,9 +6,6 @@ Realme Buds Air7 Pro hadir di Indonesia sebagai true wireless stereo yang meniti
 
 Untuk pasar Indonesia, Realme Buds Air7 Pro dipasarkan sebagai satu model Realme Buds Air7 Pro dengan pilihan warna Metallic Grey, Glory Beige, dan Racing Green. Pilihan warna ini memberi variasi gaya tanpa mengubah fungsi inti perangkat. Ketersediaan warna ini menjadi acuan varian yang dipasarkan di Indonesia.
 
-Website:
-https://www.realme.com/id/more-products/realme-buds-air-7-pro
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Earphones](https://jungkat.com/category/earphones)
 
-*Updated on 2026-07-21 02:45:26 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

@@ -1,10 +1,10 @@
 [Jungkat Data](../../README.md) / [Electronics & Technology](../README.md) / [Smartphones](README.md)
 
-# Redmi Note 14 Pro 5G
+# Redmi Note 14 Pro\+ 5G
 
-Redmi Note 14 Pro 5G resmi hadir di Indonesia sebagai ponsel kelas menengah yang menonjolkan kamera beresolusi tinggi, layar AMOLED tajam, dan ketahanan bodi yang lebih serius. Perangkat ini menjalankan Xiaomi HyperOS sebagai sistem operasi bawaannya. Ponsel ini dipasarkan dengan fokus pada pengalaman foto, tampilan layar premium, serta dukungan konektivitas modern seperti 5G dan NFC. Varian warna yang ditampilkan untuk pasar Indonesia mencakup Midnight Black, Coral Green, Lavender Purple, dan Sand Gold. Redmi Note 14 Pro 5G juga membawa desain yang terasa rapi dan modern untuk penggunaan harian.
+Redmi Note 14 Pro+ 5G adalah salah satu model kelas atas dari lini Redmi Note yang secara resmi hadir di Indonesia. Perangkat ini diposisikan untuk pengguna yang menginginkan kombinasi performa tinggi, pengalaman multimedia premium, kamera berkualitas, dan teknologi yang relevan dengan kebutuhan modern. Semua spesifikasi berikut bersumber dari data final yang dirilis oleh Xiaomi Indonesia dan media teknologi yang mengutipnya secara tepat.
 
-Dari sisi performa, Redmi Note 14 Pro 5G menggunakan chipset MediaTek Dimensity 7300-Ultra. Chipset ini dibuat dengan proses manufaktur 4 nm dan dipasangkan dengan CPU octa-core hingga 2.5 GHz. Pengolah grafisnya memakai Mali-G615 MC2 untuk kebutuhan visual, animasi antarmuka, dan game yang kompatibel. Untuk memori, Xiaomi Indonesia menyediakan konfigurasi 8 GB RAM dengan 256 GB penyimpanan, serta 12 GB RAM dengan 512 GB penyimpanan. Jenis memori yang digunakan adalah LPDDR4X untuk RAM dan UFS 2.2 untuk penyimpanan.
+Smartphone ini menjalankan Android 14 dengan antarmuka HyperOS, sistem operasi terbaru yang dikembangkan Xiaomi untuk memberikan pengalaman pengguna yang modern, cepat, dan stabil. HyperOS dirancang untuk memaksimalkan kinerja perangkat secara keseluruhan dan menghadirkan fitur-fitur cerdas yang mendukung produktivitas sehari-hari.
 
 ## Products
 
@@ -16,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-01-26 09:11:50 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

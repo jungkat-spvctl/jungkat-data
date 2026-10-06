@@ -6,9 +6,6 @@ Bayangkan sebuah asisten pribadi yang mencatat rute lari pagi Anda secara akurat
 
 Salah satu daya tarik utama Xiaomi Redmi Watch 6 adalah layar AMOLED berukuran 2,07 inci. Layar ini menghadirkan area tampilan yang luas sehingga informasi lebih mudah dibaca. Resolusi 432 x 514 piksel dengan kerapatan 324 PPI menghasilkan tampilan yang tajam dan detail. Tulisan, ikon, serta berbagai informasi pada layar terlihat jelas dalam berbagai kondisi penggunaan.
 
-Website:
-https://www.mi.co.id/id/product/redmi-watch-6/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartwatches](https://jungkat.com/category/smartwatches)
 
-*Updated on 2026-07-21 03:09:23 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

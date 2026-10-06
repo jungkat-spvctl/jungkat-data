@@ -6,9 +6,6 @@ Samsung Galaxy Watch9 membawa pemantauan kesehatan, tidur, kebugaran, dan aktivi
 
 Dua pilihan ukuran, layar terang hingga 3000 nits, prosesor Qualcomm SW6100, dan baterai hingga 30 jam saat Always-on Display aktif membuat jam ini relevan bagi orang yang ingin memahami kondisi tubuh tanpa mengabaikan kenyamanan sehari-hari. Namun, sejumlah fungsi kesehatan memiliki persyaratan khusus dan tidak ditujukan sebagai pengganti diagnosis medis.
 
-Website:
-https://www.samsung.com/id/watches/galaxy-watch/galaxy-watch9-40mm-cream-bluetooth-sm-l340nzeaxse/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartwatches](https://jungkat.com/category/smartwatches)
 
-*Updated on 2026-08-03 12:02:41 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

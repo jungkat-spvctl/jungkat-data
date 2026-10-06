@@ -6,9 +6,6 @@ Realme Watch S2 adalah smartwatch yang resmi dipasarkan di Indonesia. Perangkat 
 
 Realme Watch S2 tersedia di Indonesia dalam satu SKU resmi. Tidak terdapat varian ukuran casing atau versi berbeda yang dipasarkan secara terpisah. Semua fitur dan spesifikasi yang dijelaskan di bawah ini mengacu pada unit retail Indonesia.
 
-Website:
-https://www.realme.com/id/more-products/realme-watch-s2
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartwatches](https://jungkat.com/category/smartwatches)
 
-*Updated on 2026-07-21 03:12:46 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

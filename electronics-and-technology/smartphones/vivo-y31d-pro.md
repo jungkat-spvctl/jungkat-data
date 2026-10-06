@@ -6,9 +6,6 @@ Menjawab kebutuhan mobilitas masa kini, Vivo Y31d Pro resmi meluncur di Indonesi
 
 Dari sisi performa, Vivo Y31d Pro menggunakan prosesor Snapdragon 685. Prosesor ini memiliki konfigurasi delapan inti yang dirancang untuk menjaga kestabilan kinerja. Fabrikasi yang digunakan berada pada proses 6 nm. Hal ini membantu efisiensi daya sekaligus menjaga performa tetap responsif.
 
-Website:
-https://www.vivo.com/id/products/y31d-pro
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:00:22 UTC.*
+*Updated on 2026-09-25 23:34:21 UTC.*

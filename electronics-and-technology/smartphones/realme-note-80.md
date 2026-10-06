@@ -6,9 +6,6 @@ realme Note 80 hadir sebagai smartphone yang mengutamakan ketahanan, daya tahan 
 
 "Tahan Banting, Baterai Besar, Lancar Seharian" terasa sangat sesuai dengan karakter utama realme Note 80. Perangkat ini membawa perlindungan ArmorShell yang dirancang untuk meningkatkan ketahanan bodi. realme juga menghadirkan sertifikasi ketahanan benturan standar militer MIL-STD-810H. Selain itu, tersedia perlindungan IP54 untuk menghadapi debu dan percikan air dalam penggunaan sehari-hari.
 
-Website:
-https://www.realme.com/id/realme-note80
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:16:09 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

@@ -6,9 +6,6 @@ Pasar True Wireless Stereo (TWS) di Indonesia kembali kedatangan penantang kuat 
 
 Realme Buds Air 6 Pro dipasarkan di Indonesia sebagai satu SKU tunggal yang sama pada katalog produk Realme Indonesia. Tidak terdapat varian ukuran atau versi berbeda yang terdaftar secara terpisah untuk pasar Indonesia.
 
-Website:
-https://www.realme.com/id/more-products/realme-buds-air-6-pro
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Earphones](https://jungkat.com/category/earphones)
 
-*Updated on 2026-07-16 10:07:42 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

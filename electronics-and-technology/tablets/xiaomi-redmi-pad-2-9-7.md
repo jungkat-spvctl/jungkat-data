@@ -6,9 +6,6 @@ Xiaomi Redmi Pad 2 9.7 memiliki layar jernih untuk hiburan lebih seru. Tablet in
 
 Selain layar, Xiaomi Redmi Pad 2 9.7 juga menawarkan baterai 7600 mAh, bodi berbahan paduan aluminium berkekuatan tinggi, prosesor Qualcomm Snapdragon 6s 4G Gen 2, serta fitur konektivitas antarperangkat Xiaomi. Kombinasi ini membuatnya relevan untuk pengguna yang mencari tablet Wi-Fi untuk hiburan, belajar, bekerja ringan, dan penggunaan harian di rumah.
 
-Website:
-https://www.mi.co.id/id/product/redmi-pad-2-9-7-inch/specs/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Tablets](https://jungkat.com/category/tablets)
 
-*Updated on 2026-06-30 12:37:55 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

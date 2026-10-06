@@ -6,9 +6,6 @@ vivo Y500 membawa karakter produk sebagai: baterai besar 8100 mAh untuk pengguna
 
 Selain baterai, vivo Y500 juga memadukan layar AMOLED 120Hz, kamera utama 50 MP, ketahanan IP68 dan IP69, fitur AI, serta pilihan penyimpanan 128 GB atau 256 GB. Artikel ini membahas spesifikasi vivo Y500 dengan sudut pandang penggunaan sehari-hari, bukan sekadar daftar angka.
 
-Website:
-https://www.vivo.com/id/products/y500
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 08:44:13 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

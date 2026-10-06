@@ -6,9 +6,6 @@ Realme C85 Pro hadir di Indonesia sebagai smartphone 4G yang menonjolkan daya ta
 
 Untuk pasar Indonesia, Realme C85 Pro tersedia dalam dua pilihan warna, yaitu Parrot Purple dan Peacock Green. Perbedaan warna tidak mengubah spesifikasi inti perangkat. Dua opsi warna ini memberi pilihan gaya yang sederhana untuk pemakaian sehari hari. Nama warna mengikuti varian yang tercantum untuk Indonesia.
 
-Website:
-https://www.realme.com/id/realme-c85-pro
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-02-12 02:45:50 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

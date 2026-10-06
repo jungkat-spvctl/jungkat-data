@@ -6,9 +6,6 @@ OPPO Find N3 Flip resmi hadir di Indonesia sebagai smartphone lipat bergaya flip
 
 Unit retail Indonesia tersedia dalam konfigurasi RAM 12 GB dan penyimpanan internal 256 GB. Kombinasi ini menggunakan teknologi RAM LPDDR5X dan penyimpanan UFS 4.0. Perangkat ini dipasarkan resmi dalam tiga pilihan warna yaitu Sleek Black, Cream Gold, dan Misty Pink. Tidak terdapat varian ukuran lain untuk pasar Indonesia.
 
-Website:
-https://www.oppo.com/id/smartphones/series-find-n/find-n3-flip/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-02-27 00:00:16 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

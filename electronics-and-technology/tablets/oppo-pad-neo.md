@@ -6,9 +6,6 @@ OPPO Pad Neo hadir di Indonesia sebagai tablet dengan fokus utama pada pengalama
 
 Tablet ini menggunakan RAM LPDDR4X dan penyimpanan UFS 2.2. Kombinasi tersebut dirancang untuk menjaga kestabilan performa saat membuka banyak aplikasi sekaligus. Dukungan memori eksternal juga tersedia bagi pengguna yang membutuhkan ruang penyimpanan tambahan.
 
-Website:
-https://www.oppo.com/id/product/oppo-pad-neo.P.P1100151
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Tablets](https://jungkat.com/category/tablets)
 
-*Updated on 2026-02-27 07:20:19 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

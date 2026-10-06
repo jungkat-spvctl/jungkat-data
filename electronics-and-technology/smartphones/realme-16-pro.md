@@ -1,13 +1,10 @@
 [Jungkat Data](../../README.md) / [Electronics & Technology](../README.md) / [Smartphones](README.md)
 
-# realme 16 Pro
+# realme 16 Pro\+
 
-realme 16 Pro hadir sebagai smartphone modern yang menggabungkan kamera resolusi tinggi, performa cepat, dan baterai besar dalam satu perangkat. Smartphone ini membawa kamera utama 200MP yang dirancang untuk menghasilkan foto portrait lebih detail dan tajam. Kapasitas baterai 7000mAh juga menjadi salah satu daya tarik utama untuk penggunaan sepanjang hari. Selain itu, desain bodinya tetap ramping sehingga nyaman digunakan dalam berbagai aktivitas.
+realme 16 Pro+ hadir sebagai smartphone premium yang mengutamakan kualitas kamera, performa cepat, dan daya tahan baterai besar dalam desain modern. Smartphone ini membawa kamera utama 200MP dengan sistem FullFocal Portrait untuk menghasilkan foto detail di berbagai jarak pengambilan gambar. Performa perangkat didukung Snapdragon 7 Gen 4 yang dipadukan RAM 12GB dan penyimpanan internal 512GB. Layar AMOLED 144Hz membuat tampilan terasa sangat mulus untuk hiburan maupun penggunaan sehari-hari. Baterai 7000mAh dan dukungan 80W Ultra Charge membuat penggunaan terasa lebih nyaman sepanjang hari.
 
-Layar realme 16 Pro menggunakan panel AMOLED berukuran 6,78 inci dengan resolusi 1272 x 2772 piksel. Tampilan layar terlihat tajam dengan warna kaya dan kontras yang tinggi. Refresh rate 144Hz membuat animasi dan pergerakan layar terasa sangat mulus. Aktivitas seperti scrolling media sosial, bermain game, hingga menonton video terasa lebih nyaman di mata.
-
-Website:
-https://www.realme.com/id/realme-16-pro-5g
+"Kamera 200MP, Zoom Jauh, Baterai Besar untuk Seharian" menggambarkan karakter utama realme 16 Pro+ dengan sangat tepat. Smartphone ini dirancang untuk pengguna yang aktif mengambil foto, membuat video, bermain game, hingga multitasking dalam waktu lama. Kamera resolusi tinggi menjadi daya tarik utama untuk kebutuhan fotografi modern. Baterai besar membuat pengguna tidak perlu sering mencari charger saat beraktivitas di luar rumah. Desain premium dan fitur kamera lengkap membuat perangkat ini terlihat modern sekaligus fungsional.
 
 ## Products
 
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:13:56 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

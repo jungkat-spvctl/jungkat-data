@@ -6,9 +6,6 @@ Menyasar pengguna yang mendambakan smartphone premium tanpa kompromi, Vivo X300 
 
 Vivo X300 dipasarkan di Indonesia sebagai bagian dari keluarga X300 Series yang membawa teknologi kamera hasil kolaborasi dengan ZEISS. Kolaborasi ini menghadirkan pendekatan fotografi yang lebih serius pada smartphone. Teknologi optik dan pemrosesan gambar yang digunakan membantu menghasilkan foto dengan warna yang natural dan detail yang lebih jelas. Pendekatan ini menjadikan pengalaman fotografi terasa lebih profesional.
 
-Website:
-https://www.vivo.com/id/products/x300
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:21:27 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

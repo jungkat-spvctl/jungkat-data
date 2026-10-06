@@ -6,9 +6,6 @@ Realme Buds T310 adalah earbuds True Wireless Stereo (TWS) yang resmi hadir di I
 
 Untuk pasar Indonesia, Realme Buds T310 dipasarkan dalam satu SKU retail tanpa variasi ukuran atau versi lain. Semua data teknis yang dituliskan berikut ini merujuk hanya pada unit yang tersedia dan dijual di Indonesia.
 
-Website:
-https://www.realme.com/id/more-products/realme-buds-t310
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Earphones](https://jungkat.com/category/earphones)
 
-*Updated on 2026-07-21 02:44:35 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

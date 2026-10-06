@@ -6,9 +6,6 @@ Vivo X100 hadir di Indonesia sebagai smartphone flagship yang menonjolkan kemamp
 
 Vivo memasarkan Vivo X100 di Indonesia dalam konfigurasi 12GB RAM dan 256GB penyimpanan internal. Kapasitas RAM yang besar membantu perangkat menjalankan banyak aplikasi secara bersamaan dengan lebih lancar. Penyimpanan internal yang luas juga memberi ruang besar untuk menyimpan foto, video, serta berbagai aplikasi. Kombinasi ini membuat perangkat siap digunakan untuk aktivitas kreatif maupun produktif.
 
-Website:
-https://www.vivo.com/id/products/x100
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 00:39:20 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

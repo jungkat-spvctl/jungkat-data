@@ -6,9 +6,6 @@ Samsung Galaxy Watch Ultra2 dirancang bagi pengguna aktif yang memerlukan jam pi
 
 Daya tariknya tidak berhenti pada konstruksi. Baterai 800 mAh dapat digunakan hingga 60 jam saat Always-on Display aktif, sementara layar 1,52 inci mencapai kecerahan 5.000 nits. Kombinasi tersebut penting ketika rute, statistik latihan, atau metrik penyelaman harus dibaca di luar ruangan.
 
-Website:
-https://www.samsung.com/id/watches/galaxy-watch/galaxy-watch-ultra2-titanium-silver-bluetooth-sm-l710nzsaxse/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartwatches](https://jungkat.com/category/smartwatches)
 
-*Updated on 2026-08-03 13:45:26 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

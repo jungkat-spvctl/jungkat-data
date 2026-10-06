@@ -6,9 +6,6 @@ Realme Buds T200 hadir di Indonesia sebagai true wireless stereo yang dirancang 
 
 Produk yang dipasarkan di Indonesia adalah Realme Buds T200 dengan pilihan warna Mystic Grey dan Snowy White. Kedua warna tersebut merupakan varian resmi yang tersedia. Spesifikasi teknisnya sama pada setiap pilihan warna.
 
-Website:
-https://www.realme.com/id/more-products/realme-buds-t200
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Earphones](https://jungkat.com/category/earphones)
 
-*Updated on 2026-07-21 02:45:09 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

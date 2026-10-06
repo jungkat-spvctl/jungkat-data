@@ -6,9 +6,6 @@ Samsung Galaxy A37 5G hadir sebagai smartphone yang dirancang untuk mendukung ak
 
 Perangkat ini mengusung konsep "Galaxy AI, Nightography tajam, dan baterai awet untuk setiap momen". Fokus ini terlihat dari integrasi kamera malam, kecerdasan buatan, dan efisiensi daya. Pengguna dapat langsung merasakan manfaatnya dalam penggunaan sehari-hari.
 
-Website:
-https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a37-5g-awesome-lavender-256gb-sm-a376blvtxid/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:00:49 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

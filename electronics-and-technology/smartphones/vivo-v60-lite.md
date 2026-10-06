@@ -6,9 +6,6 @@ Vivo V60 Lite hadir di Indonesia sebagai smartphone kelas menengah yang menonjol
 
 Vivo V60 Lite hadir dalam tiga pilihan warna, yaitu Vibing Blue, Vibing Pink, dan Vibing Black. Ketiga warna ini memberi karakter visual yang berbeda, mulai dari yang terlihat segar, lembut, sampai lebih netral. Pilihan warna tersebut membuat perangkat ini cocok untuk pengguna yang ingin smartphone dengan tampilan modern dan mudah dipadukan dengan gaya harian. Tampilan luar yang rapi juga memperkuat posisi Vivo V60 Lite sebagai "smartphone stylish dengan kamera jernih dan performa stabil" untuk penggunaan sehari-hari.
 
-Website:
-https://www.vivo.com/id/products/v60-lite
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 00:42:52 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

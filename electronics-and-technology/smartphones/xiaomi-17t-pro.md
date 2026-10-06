@@ -6,9 +6,6 @@ Banyak momen menarik justru terjadi ketika jarak menjadi kendala. Pertunjukan mu
 
 Kemampuan fotografi tersebut tidak berdiri sendiri. Saat pengguna menghabiskan waktu seharian di luar rumah, kamera yang baik akan terasa kurang maksimal jika baterai cepat habis atau layar sulit terlihat di bawah terik matahari. Xiaomi 17T Pro menggabungkan kamera telefoto Leica 5x, AI Ultra Zoom hingga 120x, layar AMOLED dengan tingkat kecerahan sangat tinggi, serta baterai 7000mAh untuk mendukung aktivitas yang berlangsung dari pagi hingga malam.
 
-Website:
-https://www.mi.co.id/id/product/xiaomi-17t-pro/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 09:46:26 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

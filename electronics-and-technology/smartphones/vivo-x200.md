@@ -6,9 +6,6 @@ Vivo X200 hadir sebagai "Flagship dengan Kamera ZEISS Canggih dan Performa Tingg
 
 Vivo X200 membawa sertifikasi IP68 dan IP69 untuk perlindungan debu dan air. Perlindungan ini membantu perangkat lebih tenang dipakai saat hujan atau aktivitas luar ruang. Ketahanan tersebut menambah rasa aman saat smartphone dibawa bepergian. Vivo juga menyiapkan desain bodi yang tetap terasa premium untuk kelas flagship.
 
-Website:
-https://www.vivo.com/id/products/x200
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 00:37:29 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

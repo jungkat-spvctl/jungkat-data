@@ -6,9 +6,6 @@ OPPO Reno16 5G menempatkan pembuatan konten sebagai ciri khas produk. Kamera ber
 
 Daya tariknya tidak berhenti pada fitur kreatif. Smartphone ini membawa tiga kamera belakang 50 MP, kamera depan ultra-wide 50 MP, telefoto dengan pembesaran optik 3,5x, layar AMOLED 120 Hz, Snapdragon 7 Gen 4, baterai 6700 mAh, pengisian daya 80W, serta bodi aluminium yang memiliki perlindungan IP68 dan IP69K.
 
-Website:
-https://www.oppo.com/id/smartphones/series-reno/reno16/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 08:49:46 UTC.*
+*Updated on 2026-09-24 13:26:13 UTC.*

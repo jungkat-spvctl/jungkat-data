@@ -6,9 +6,6 @@ Vivo X100 Pro hadir di Indonesia sebagai smartphone flagship yang menonjolkan ke
 
 Vivo memasarkan X100 Pro di Indonesia dalam konfigurasi 16GB RAM dan 512GB penyimpanan internal. Kapasitas RAM besar membantu menjalankan berbagai aplikasi secara bersamaan dengan lancar. Penyimpanan internal yang luas juga memberikan ruang besar untuk menyimpan foto beresolusi tinggi, video, serta berbagai aplikasi. Kombinasi ini mendukung penggunaan smartphone untuk aktivitas kreatif dan produktif.
 
-Website:
-https://www.vivo.com/id/products/x100pro
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 00:39:02 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

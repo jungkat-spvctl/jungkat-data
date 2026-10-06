@@ -6,9 +6,6 @@ Hadir untuk memenuhi permintaan perangkat fungsional di Indonesia, Vivo Y04s men
 
 Untuk pasar Indonesia, Vivo Y04s tersedia dalam dua SKU retail resmi. Pilihan memorinya adalah 4GB + 64GB dan 4GB + 128GB. Dua varian ini penting dicatat karena konten yang akurat harus mengikuti unit yang benar benar dijual resmi di Indonesia, bukan varian negara lain.
 
-Website:
-https://www.vivo.com/id/products/y04s
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:22:24 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

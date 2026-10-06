@@ -6,9 +6,6 @@ Vivo Y400 hadir di Indonesia sebagai smartphone yang dirancang untuk memberikan 
 
 Di pasar Indonesia, Vivo Y400 tersedia dalam dua varian memori resmi. Pilihan yang dipasarkan adalah 8GB RAM dengan penyimpanan 128GB serta 8GB RAM dengan penyimpanan 256GB. Kedua varian ini merupakan SKU retail yang dipasarkan secara resmi untuk konsumen Indonesia. Kombinasi RAM dan penyimpanan ini memberikan ruang yang cukup untuk menyimpan aplikasi, foto, video, serta berbagai file penting.
 
-Website:
-https://www.vivo.com/id/products/y400
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 00:58:56 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

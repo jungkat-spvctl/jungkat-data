@@ -6,9 +6,6 @@ Vivo Y19sGT 5G hadir di Indonesia sebagai smartphone yang dirancang untuk kebutu
 
 Untuk pasar Indonesia, Vivo Y19sGT 5G tersedia dalam tiga SKU retail resmi. Varian memorinya adalah 6GB + 128GB, 8GB + 128GB, dan 8GB + 256GB. Penyebutan varian ini penting karena konten yang akurat harus mengikuti unit yang benar benar dijual resmi di Indonesia. Dengan begitu, penulisan spesifikasi tidak tercampur dengan varian negara lain.
 
-Website:
-https://www.vivo.com/id/products/y19s-gt-5g
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 00:59:24 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

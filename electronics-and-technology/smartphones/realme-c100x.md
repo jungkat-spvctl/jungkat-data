@@ -6,9 +6,6 @@ Mencari keseimbangan antara fungsionalitas cerdas dan ketangguhan fisik? Realme 
 
 Tagline "Baterai 8000mAh, Layar 120Hz, Tangguh untuk Seharian" menggambarkan fokus utama perangkat ini. Realme menghadirkan kapasitas baterai besar untuk mendukung penggunaan intensif seperti streaming video, bermain game, hingga komunikasi harian. Layarnya juga dirancang agar tetap nyaman digunakan saat scrolling media sosial maupun bermain game MOBA. Selain itu, desain bodi dan perlindungannya dibuat lebih kuat untuk penggunaan sehari-hari.
 
-Website:
-https://www.realme.com/id/realme-c100x
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 09:51:47 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

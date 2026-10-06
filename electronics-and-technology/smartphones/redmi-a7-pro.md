@@ -6,9 +6,6 @@ Xiaomi Redmi A7 Pro hadir sebagai smartphone yang mengutamakan kenyamanan penggu
 
 "Layar Luas, Baterai Besar, Performa Tanpa Batas" terasa sangat sesuai dengan karakter perangkat ini. Layarnya menggunakan panel IPS LCD dengan refresh rate hingga 120Hz sehingga gerakan layar terasa lebih mulus saat scrolling media sosial atau berpindah aplikasi. Tampilan visual juga tetap nyaman digunakan di luar ruangan karena mendukung tingkat kecerahan hingga 800 nits HBM. Kombinasi ini membuat pengalaman penggunaan terasa lebih menyenangkan untuk berbagai aktivitas harian.
 
-Website:
-https://www.mi.co.id/id/product/redmi-a7-pro/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:20:44 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

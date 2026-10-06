@@ -6,9 +6,6 @@ Berbeda dari kebanyakan TWS konvensional yang mengabaikan kenyamanan jangka panj
 
 Kemudahan mobilitas ini turut ditunjang oleh casing pengisi daya bergaya minimalis yang mudah meluncur ke dalam saku celana. Menariknya, di balik tampilannya yang elegan, Realme telah membenamkan sertifikasi IP55. Artinya? Gawai cerdas ini memiliki ketahanan ekstra terhadap paparan debu dan percikan air, menjadikannya rekan yang tangguh untuk sesi jogging pagi yang berkeringat atau sekadar gerimis tak terduga di jalan.
 
-Website:
-https://www.realme.com/id/more-products/realme-buds-air-6
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Earphones](https://jungkat.com/category/earphones)
 
-*Updated on 2026-07-21 02:43:49 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

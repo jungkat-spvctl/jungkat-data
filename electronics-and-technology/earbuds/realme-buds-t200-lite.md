@@ -6,9 +6,6 @@ Realme Buds T200 Lite adalah perangkat True Wireless Stereo yang resmi dipasarka
 
 Untuk pasar Indonesia, Realme Buds T200 Lite dijual sebagai satu SKU resmi. Tidak terdapat pembagian varian ukuran atau versi berbeda yang dipasarkan secara terpisah di Indonesia. Spesifikasi yang dijelaskan di bawah ini berlaku untuk unit retail Indonesia. Tidak ada pencampuran data dari varian global atau China.
 
-Website:
-https://www.realme.com/id/more-products/realme-buds-t200-lite
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Earphones](https://jungkat.com/category/earphones)
 
-*Updated on 2026-07-21 02:44:05 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

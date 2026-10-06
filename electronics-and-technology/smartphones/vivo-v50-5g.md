@@ -6,9 +6,6 @@ Vivo V50 5G hadir di Indonesia sebagai smartphone yang dirancang untuk menghadir
 
 Di pasar Indonesia, Vivo V50 5G tersedia dalam beberapa konfigurasi memori resmi. Varian yang dipasarkan meliputi 8GB RAM dengan penyimpanan 256GB, 12GB RAM dengan penyimpanan 256GB, serta 12GB RAM dengan penyimpanan 512GB. Kapasitas penyimpanan yang luas memberi ruang cukup untuk menyimpan foto, video, dan berbagai aplikasi. RAM yang besar juga membantu perangkat menjalankan beberapa aplikasi sekaligus dengan lebih lancar.
 
-Website:
-https://www.vivo.com/id/products/v50
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-09 09:40:41 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

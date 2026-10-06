@@ -6,9 +6,6 @@ OPPO A6s hadir sebagai smartphone yang mengutamakan daya tahan baterai besar, pe
 
 "Baterai Besar, Performa Lancar, Siap Temani Seharian" terasa sesuai dengan karakter utama perangkat ini. Kapasitas baterainya termasuk besar di kelasnya sehingga pengguna bisa lebih tenang saat bepergian. Aktivitas seperti video call, streaming, media sosial, dan navigasi dapat berjalan lebih lama dalam satu kali pengisian daya. Pengguna juga tidak perlu terlalu khawatir ketika lupa mengisi daya pada malam hari karena teknologi 80W SUPERVOOC mampu mengisi daya dengan cepat.
 
-Website:
-https://www.oppo.com/id/smartphones/series-a/a6s/specs/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:15:39 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

@@ -6,9 +6,6 @@ Smartphone Stylish dengan Performa Stabil dan Baterai Tahan Lama menjadi benang 
 
 Dari sisi ukuran fisik, tinggi perangkat sekitar 166,61 mm dengan lebar sekitar 78,51 mm. Ketebalannya sekitar 8,61 mm sehingga masih proporsional untuk ponsel berlayar besar. Bobotnya sekitar 210 g, jadi terasa solid saat digenggam. Dimensi ini dibuat untuk memberi ruang baterai besar sekaligus layar yang lega.
 
-Website:
-https://www.oppo.com/id/product/oppo-a6x.P.P1100448
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-02-27 14:29:16 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

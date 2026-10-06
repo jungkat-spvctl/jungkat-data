@@ -6,9 +6,6 @@ OPPO Reno11 5G untuk pasar Indonesia memiliki kode model CPH2599. Perangkat ini 
 
 "Desain Elegan dengan Kamera Portrait 32MP dan Performa 5G Stabil". Kalimat ini relevan karena Reno11 5G membawa kamera portrait telefoto 32MP dan dukungan jaringan 5G pada unit Indonesia. Tagline tersebut juga selaras dengan karakter desain ramping yang menjadi identitas seri ini.
 
-Website:
-https://www.oppo.com/id/smartphones/series-reno/reno11/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-02-27 05:40:03 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

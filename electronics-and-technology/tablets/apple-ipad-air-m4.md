@@ -6,9 +6,6 @@ Sering merasa lelah membawa perangkat berat demi memenuhi mobilitas yang tinggi?
 
 Apple menghadirkan iPad Air M4 dalam dua ukuran layar yaitu 11 inci dan 13 inci untuk pasar Indonesia. Pilihan ukuran tersebut memberikan fleksibilitas bagi pengguna sesuai kebutuhan penggunaan sehari-hari. Varian 11 inci terasa lebih ringkas untuk mobilitas tinggi, sementara varian 13 inci memberikan area kerja yang lebih luas. Kedua ukuran ini tetap mempertahankan desain tipis yang nyaman dibawa ke mana saja.
 
-Website:
-https://www.apple.com/id/ipad-air/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Tablets](https://jungkat.com/category/tablets)
 
-*Updated on 2026-07-01 04:27:33 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

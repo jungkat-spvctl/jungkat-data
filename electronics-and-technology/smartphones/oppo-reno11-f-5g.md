@@ -6,9 +6,6 @@ OPPO Reno11 F 5G resmi hadir di Indonesia sebagai smartphone kelas menengah prem
 
 Unit retail Indonesia tersedia dalam konfigurasi 8 GB RAM dan 256 GB penyimpanan internal. RAM yang digunakan bertipe LPDDR4X dan penyimpanan menggunakan teknologi UFS 3.1 untuk kecepatan baca dan tulis data yang lebih responsif. Perangkat ini juga mendukung ekspansi penyimpanan melalui slot microSD sesuai kebutuhan pengguna.
 
-Website:
-https://www.oppo.com/id/smartphones/series-reno/reno11-f/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-02-27 02:42:48 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

@@ -6,9 +6,6 @@ Vivo Y03t hadir di Indonesia sebagai smartphone yang dirancang untuk memberikan 
 
 Perangkat ini merupakan bagian dari lini Y Series yang dikenal mengutamakan kepraktisan dan keandalan untuk penggunaan sehari hari. Vivo merancang Y03t agar tetap mudah digunakan oleh berbagai kalangan pengguna. Antarmuka yang sederhana dan fitur yang relevan membuat smartphone ini mudah dioperasikan bahkan bagi pengguna yang baru menggunakan smartphone. Hal ini membuat perangkat tetap terasa nyaman digunakan sepanjang hari.
 
-Website:
-https://www.vivo.com/id/products/param/y03t
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 01:01:42 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

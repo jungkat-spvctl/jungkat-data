@@ -6,9 +6,6 @@ Dirancang khusus untuk menunjang rutinitas tanpa henti, Vivo Y05 meluncur sebaga
 
 Vivo Y05 menggunakan layar IPS LCD berukuran 6,74 inci dengan resolusi 1600 x 720 piksel. Ukuran layar yang luas membuat aktivitas menonton video dan membaca konten terasa lebih nyaman. Panel layarnya juga mendukung refresh rate 120Hz sehingga pergerakan animasi terlihat lebih halus. Saat menggulir media sosial atau berpindah aplikasi, tampilan terasa lebih responsif.
 
-Website:
-https://www.vivo.com/id/products/y05
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:21:04 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

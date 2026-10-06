@@ -6,9 +6,6 @@ Punya jadwal padat dan butuh smartphone yang bisa mengimbangi gaya hidup aktif A
 
 Vivo Y21d dipasarkan di Indonesia dengan beberapa konfigurasi memori resmi. Varian yang tersedia meliputi 4GB RAM dengan penyimpanan 128GB, 6GB RAM dengan penyimpanan 128GB, 6GB RAM dengan penyimpanan 256GB, serta 8GB RAM dengan penyimpanan 128GB. Pilihan memori ini memberikan fleksibilitas bagi pengguna dalam menyesuaikan kebutuhan penyimpanan data. Kapasitas penyimpanan yang besar membantu pengguna menyimpan foto, video, dan aplikasi tanpa cepat kehabisan ruang.
 
-Website:
-https://www.vivo.com/id/products/y21d
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:22:06 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

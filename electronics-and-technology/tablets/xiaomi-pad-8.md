@@ -6,9 +6,6 @@ Xiaomi Pad 8 merupakan tablet yang dipasarkan resmi di Indonesia oleh Xiaomi dan
 
 Dari sisi desain, Xiaomi Pad 8 memiliki dimensi tinggi 251,22 mm, lebar 173,42 mm, dan ketebalan 5,75 mm. Bobot perangkat berada di angka 485 gram, yang membuatnya tetap nyaman digunakan dalam durasi panjang. Desain tipis ini mendukung mobilitas tinggi tanpa mengorbankan kekuatan struktur perangkat. Bentuknya memudahkan penggunaan baik dalam posisi horizontal maupun vertikal. Xiaomi juga mempertahankan desain yang bersih dan fungsional. Hal ini membuat Xiaomi Pad 8 tetap relevan untuk penggunaan profesional maupun personal.
 
-Website:
-https://www.mi.co.id/id/product/xiaomi-pad-8/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Tablets](https://jungkat.com/category/tablets)
 
-*Updated on 2026-06-11 10:43:05 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

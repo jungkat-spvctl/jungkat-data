@@ -6,9 +6,6 @@ OPPO Find N3 untuk pasar Indonesia dipasarkan dengan model Find N3 (CPH2499). Pe
 
 Untuk varian Indonesia, kapasitas RAM dan penyimpanan yang dijual adalah 16 GB + 512 GB. Tipe RAM yang digunakan adalah LPDDR5X dan tipe penyimpanannya UFS 4.0. Kombinasi ini fokus pada respons cepat saat multitasking dan saat memindahkan file berukuran besar.
 
-Website:
-https://www.oppo.com/id/smartphones/series-find-n/find-n3/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-02-26 13:04:33 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

@@ -6,9 +6,6 @@ POCO X8 Pro Max hadir sebagai smartphone kelas tinggi yang mengusung fokus utama
 
 Layar menjadi salah satu komponen utama yang menonjol pada perangkat ini. POCO X8 Pro Max menggunakan panel AMOLED berukuran 6,83 inci dengan resolusi 2772 x 1280. Refresh rate mencapai 120Hz yang memberikan pengalaman visual halus saat scrolling maupun bermain game. Rasio kontras mencapai 8.000.000:1 sehingga menghasilkan tampilan warna yang dalam dan detail. Kecerahan puncak mencapai 3500 nits pada area tertentu layar, didukung kecerahan HBM 2000 nits dan tipikal 800 nits. Hal ini memastikan layar tetap jelas terlihat bahkan di bawah sinar matahari terang.
 
-Website:
-https://www.mi.co.id/id/product/poco-x8-pro-max/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:02:46 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

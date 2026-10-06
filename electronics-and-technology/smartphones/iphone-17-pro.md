@@ -6,9 +6,6 @@ iPhone 17 Pro adalah salah satu smartphone flagship terbaru Apple yang hadir res
 
 Tagline "Baterai Tahan Lama, Performa Super Cepat" menjadi salah satu daya tarik utama iPhone 17 Pro karena perangkat ini menghadirkan kombinasi efisiensi daya dan performa tinggi dalam penggunaan harian. Dukungan chip A19 Pro dan optimalisasi iOS 26 membuat perangkat mampu menjalankan berbagai aplikasi berat dengan respons cepat sekaligus tetap hemat daya untuk penggunaan lebih lama.
 
-Website:
-https://www.apple.com/id/iphone-17-pro/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-05-27 02:42:18 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

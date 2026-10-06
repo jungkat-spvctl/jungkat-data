@@ -6,9 +6,6 @@ Realme Note 60x resmi dipasarkan di Indonesia sebagai smartphone 4G yang menguta
 
 Untuk pasar Indonesia, Realme Note 60x tersedia dalam konfigurasi RAM 4GB dengan dukungan RAM Dinamis hingga 8GB. Penyimpanan internal yang tersedia adalah 64GB dan 128GB. RAM Dinamis bekerja melalui sistem perangkat lunak untuk membantu memperluas kapasitas memori saat dibutuhkan, sehingga perpindahan antar aplikasi terasa lebih lancar. Penyimpanan juga dapat diperluas menggunakan kartu microSD melalui slot khusus.
 
-Website:
-https://www.realme.com/id/realme-note-60x
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-02-12 07:05:30 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

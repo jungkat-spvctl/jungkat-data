@@ -6,9 +6,6 @@ POCO X8 Pro hadir sebagai smartphone dengan fokus pada performa tinggi, layar be
 
 Pada sektor penyimpanan dan RAM, POCO X8 Pro tersedia dalam beberapa konfigurasi yaitu 8GB + 256GB, 8GB + 512GB, dan 12GB + 512GB. RAM menggunakan teknologi LPDDR5X yang mendukung kecepatan pemrosesan tinggi. Penyimpanan internal menggunakan UFS 4.1 untuk meningkatkan kecepatan baca dan tulis data. Kombinasi ini memungkinkan aplikasi terbuka lebih cepat dan respons sistem lebih stabil. Pengguna dapat menyimpan berbagai file tanpa khawatir keterbatasan ruang. Hal ini sangat mendukung penggunaan jangka panjang.
 
-Website:
-https://www.mi.co.id/id/product/poco-x8-pro/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:03:08 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

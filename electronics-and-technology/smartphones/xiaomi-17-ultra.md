@@ -6,9 +6,6 @@ Xiaomi 17 Ultra hadir sebagai smartphone premium yang mengutamakan kualitas kame
 
 Desain Xiaomi 17 Ultra tampil modern dengan bodi flat yang terlihat rapi dan elegan. Dimensi bodinya berada di angka 162.9 x 77.6 x 8.3 mm dengan bobot sekitar 218 gram sehingga tetap terasa premium saat digenggam. Xiaomi menghadirkan beberapa pilihan warna seperti Black, White, dan Starlit Green yang memberikan kesan eksklusif. Material dan konstruksi bodinya juga dirancang untuk menghadirkan pengalaman penggunaan yang nyaman dalam waktu lama. Struktur Xiaomi Guardian Structure membantu memberikan perlindungan menyeluruh untuk penggunaan harian.
 
-Website:
-https://www.mi.co.id/id/product/xiaomi-17-ultra/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 10:17:00 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

@@ -6,9 +6,6 @@ Vivo Y19s Pro hadir di Indonesia sebagai smartphone yang dirancang untuk memberi
 
 Di pasar Indonesia, Vivo Y19s Pro tersedia dalam beberapa konfigurasi memori resmi. Varian yang dipasarkan mencakup 4GB RAM dengan penyimpanan 64GB, 4GB RAM dengan penyimpanan 128GB, serta 6GB RAM dengan penyimpanan 128GB. Kapasitas ini memberi pilihan yang cukup fleksibel bagi pengguna sesuai kebutuhan penggunaan sehari hari. Dengan pilihan memori tersebut, pengguna dapat menyimpan berbagai aplikasi, foto, dan video tanpa cepat kehabisan ruang.
 
-Website:
-https://www.vivo.com/id/products/y19s-pro
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 01:00:05 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

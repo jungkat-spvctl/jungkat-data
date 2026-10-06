@@ -6,9 +6,6 @@ OPPO A5 adalah smartphone seri A yang dirancang untuk penggunaan harian dengan f
 
 OPPO A5 hadir dengan desain bodi yang kokoh namun tetap nyaman digenggam untuk penggunaan sehari-hari. Meskipun membawa baterai berkapasitas besar, ukuran dan bobot perangkat tetap terasa seimbang di tangan. Pengguna tetap nyaman menggunakan smartphone ini dalam waktu lama untuk bekerja, belajar, atau hiburan. Desain seperti ini membuat OPPO A5 cocok digunakan untuk aktivitas indoor maupun outdoor.
 
-Website:
-https://www.oppo.com/id/smartphones/series-a/a5/
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-05-27 02:52:58 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

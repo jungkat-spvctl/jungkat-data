@@ -6,9 +6,6 @@ Vivo Y19s hadir di Indonesia sebagai smartphone yang dirancang untuk memberikan 
 
 Vivo menghadirkan Y19s sebagai bagian dari lini Y Series yang dikenal dengan fokus pada keandalan penggunaan harian. Smartphone ini menggabungkan desain yang terlihat modern dengan fitur yang dirancang untuk penggunaan jangka panjang. Kombinasi tersebut membuat perangkat tetap relevan bagi pengguna yang menginginkan smartphone sederhana namun tetap fungsional.
 
-Website:
-https://www.vivo.com/id/products/param/y19s
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-27 01:01:17 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

@@ -6,9 +6,6 @@ Vivo V40 Lite 5G hadir di Indonesia sebagai smartphone yang dirancang untuk memb
 
 Di pasar Indonesia, Vivo V40 Lite 5G tersedia dalam dua konfigurasi memori resmi. Varian yang dipasarkan adalah 8GB RAM dengan penyimpanan 256GB serta 12GB RAM dengan penyimpanan 512GB. Kapasitas penyimpanan yang luas membantu pengguna menyimpan foto, video, dan berbagai aplikasi tanpa cepat kehabisan ruang. RAM yang besar juga membantu perangkat menjalankan beberapa aplikasi secara bersamaan dengan lebih lancar.
 
-Website:
-https://www.vivo.com/id/products/v40-lite-5g
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-03-09 10:02:38 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*

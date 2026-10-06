@@ -6,9 +6,6 @@ Realme C100i hadir dengan ciri khas produk yang jelas: baterai 7000 mAh untuk pe
 
 Yang menarik, Realme C100i tidak hanya mengandalkan baterai besar. Smartphone ini juga membawa layar 6.8 inch 120Hz, perlindungan IP64, ArmorShell Protection, pilihan penyimpanan 128 GB atau 256 GB, serta sejumlah fitur AI yang membuatnya terasa lebih lengkap untuk kelas penggunaan sehari-hari.
 
-Website:
-https://www.realme.com/id/realme-c100i
-
 ## Products
 
 Complete information:
@@ -19,4 +16,4 @@ Category:
 
 [Smartphones](https://jungkat.com/category/smartphones)
 
-*Updated on 2026-07-22 09:55:34 UTC.*
+*Updated on 2026-09-23 14:15:48 UTC.*
